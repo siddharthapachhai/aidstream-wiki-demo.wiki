@@ -56,3 +56,45 @@ The activity elements checklists consist a number of elements which can be check
 * Budget
 * Transaction
 
+## Default values
+
+*Default currency* This is the default value of currency that is used for all currency related entries. There are some instances where aidstream asks for currency if default currency is present that the entry is in the default currency when currency is left ‘blank’.
+
+*Default language* Default language also acts in a similar manner. Default language is considered when any other languages are not specified.  
+
+*Hierarchy* IATI allows for activities to be reported hierarchically (eg. parent - child ; programme - project - sub-project, etc). If you are reporting your activities in a flat, non-hierarchical structure enter a "1". If most of your activities are at a lower level you may enter that level here (Those activities with a different level can be edited as you are entering them.)
+
+*Default collaboration type*   The type of collaboration involved in the activity’s disbursements, e.g. “bilateral” or “multilateral
+*Default flow type* Whether the activity is funded by Official Development Assistance (ODA), Other Official Flows (OOF), etc
+
+*Default finance type* The type of finance (e.g. grant, loan, debt relief, etc). This the default value for all transactions in the activity report; it can be overridden by individual transactions.
+
+*Default Aid type* The type of aid being supplied (project-type intervention, budget support, debt relief, etc.). This element specifies a default for all the activity’s financial transactions; it can be overridden at the individual transaction level.
+
+*Default tied status* Whether the aid is untied, tied, or partially tied. This element specifies a default for all the activity’s financial transactions; it can be overridden at the individual transaction level.If an activity is partially tied it is recommended that tied and untied commitments are reported as separate transactions and that transaction/tied-status is used to classify them.
+
+*Humanitarian* To specify whether the organization is a humanitarian organization or not.
+
+Users
+
+In the Users panel there is an option to add a user on the top right hand side. This will open a new form where you can fill in information to create a new user.
+
+When the page opens up for there to be user information to be added there are certain information that will be needed.
+
+**First/ Last name** The Name of the person you will be adding as a user
+
+**Email address** His or her email address(It can not be used before)
+
+**User name** When selecting a user name the organization abbreviation will automatically be generated in the front (eg if for organization ‘example’ abv=’ex’ than user will be ‘ex_abc’)
+
+**Password** the password that the new user will be using 
+
+**Permission** You can select from a list of permissions for the users. (1) Viewer: The user can only look at the data and the information but cannot edit it. (2) Publisher: The user can add new entries, edit new entries, delete entries and publish them as activities. (3) Editor: The user can only add and edit activities (or entries to the activity). (4) Admin: This user has all the privileges.
+
+## Managing users(For admins)
+
+When you have created enough users the next part of the user process is managing users. You can go to the ‘user’ option in the settings menu and edit the users. You can change the permissions of these users according to what you want. It is also possible to delete users which were mistakenly created or for any other reasons.
+
+![user creation](https://cloud.githubusercontent.com/assets/22673432/19182030/83a21790-8c90-11e6-9af0-dfc6431076cd.png)
+
+
