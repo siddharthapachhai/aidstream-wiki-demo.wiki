@@ -4,6 +4,11 @@ On the home page there are two ways to go to the registration
 * You can reach the registration page directly from the home page and choosing [getting started](https://aidstream.org/auth/register) 
 * On the top hand side there is a 'Login/Register' button, once in the  login page, scroll down to below the login box and click on the 'Create an account' link, which will take you to the Registration form .Complete the registration form to set your organisation up with an AidStream account
 
+There are main parts to the registration process
+* The organization information which is related to your organization
+* Admin information which deals with the information related to emails addresses and names of the user
+* The last part of the process is the email verification 
+
 
 Once you reach the registration page you will see the needed information you have to enter to register your organization.
 
