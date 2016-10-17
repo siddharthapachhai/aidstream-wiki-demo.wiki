@@ -69,7 +69,7 @@ Things to be considered while working on sector
 
 **Policy Marker**: A description of the policy marker. This MUST ONLY be used where vocabulary = “99 - RO” (the reporting organisation’s own marker vocabulary). May be repeated for multiple languages.
 
-Colaboration type, Default flow type, Default finance type, Default Aid type and tied status have already been explained in Settings, under it Default values
+Colaboration type, Default flow type, Default finance type, Default Aid type and tied status have already been explained in [Settings](https://github.com/siddharthapachhai/aidstream-wiki-demo/wiki/Settings), under it Default values
 
 
 
