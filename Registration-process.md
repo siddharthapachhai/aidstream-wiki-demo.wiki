@@ -1,17 +1,9 @@
-Welcome to the aidstream-wiki-demo wiki!
-#*Aidstream registration proces*
-When you go to the link aidstream.org, you arrive at the homepage where you have the description of what aidstream has to offer.
-* Who’s using it?
-* User Guide
-* Login/Register
-* Get started
-
-When you have decided that you want to  publish through aidstream the next step will be registering your organization.
 
 On the home page there are two ways to go to the registration
 
+* You can reach the registration page directly from the home page and choosing [getting started](https://aidstream.org/auth/register) 
 * On the top hand side there is a 'Login/Register' button, once in the  login page, scroll down to below the login box and click on the 'Create an account' link, which will take you to the Registration form .Complete the registration form to set your organisation up with an AidStream account
-* The other way to reach this page is directly from the home page and choosing getting started
+
 
 Once you reach the registration page you will see the needed information you have to enter to register your organization.
 
