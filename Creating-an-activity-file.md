@@ -55,7 +55,7 @@ http://iatistandard.org/202/codelists/ContactType/
 
 ### Classification
 
-***Sector:** The sector refer defines what sector the activity is being conducted in
+**Sector:** The sector refer defines what sector the activity is being conducted in
 Sector vocabulary:It should be considered that the sector codes change according to the different vocabulary. To understand the different vocabulary
 http://iatistandard.org/202/codelists/SectorVocabulary/
 
@@ -70,6 +70,58 @@ Things to be considered while working on sector
 **Policy Marker**: A description of the policy marker. This MUST ONLY be used where vocabulary = “99 - RO” (the reporting organisation’s own marker vocabulary). May be repeated for multiple languages.
 
 Colaboration type, Default flow type, Default finance type, Default Aid type and tied status have already been explained in [Settings](https://github.com/siddharthapachhai/aidstream-wiki-demo/wiki/Settings), under it [Default values](https://github.com/siddharthapachhai/aidstream-wiki-demo/wiki/Settings#default-values)
+
+**Country budget item**: This item encodes the alignment of activities with both the functional and administrative classifications used in the recipient country’s Chart of Accounts. This applies to both on- and off-budget activities
+* http://iatistandard.org/202/codelists/BudgetIdentifierVocabulary/
+* This element should occur no more than once (within each parent element)
+
+**Humanitarian scope**: Classification of emergencies, appeals and other humanitarian events and actions
+
+### Financial
+
+**Budget**
+The main aspect of budget in the financial part of the activity is to allocate the budget for activiy.
+* The value of the aid activity’s budget for each financial quarter or year over the lifetime of the activity
+* The total budget for an activity should be reported as a commitment in the transaction element
+* While it is useful for the sum of budgets to match the sum of commitments this is not necessarily the case, depending on a publisher’s business model and legal frameworks
+
+**Planned disbursement**
+* The planned disbursement element should only be used to report specific planned cash transfers
+* These should be reported for a specific date or a meaningfully predictable period
+* These transactions should be reported in addition to budgets - which are typically annual breakdowns of the total activity commitment
+
+**Transaction**
+
+You can add the transaction manually or upload it. All the uploading methods will be explained in the uploading section.
+
+* To understand the different transaction codes http://iatistandard.org/202/codelists/TransactionType/
+* Recipient region/country can be specified here but should not be if it is already present in activity level
+
+**Provider org**
+For incoming funds this is the organisation from which the transaction originated
+ If omitted on outgoing funds the reporting-org is assumed
+http://iatistandard.org/202/codelists/OrganisationType/
+**Reciever org**
+The organisation receiving the money from the transaction (if omitted on incoming funds then the receiver organisation is assumed to be the reporting organisation)
+http://iatistandard.org/202/codelists/OrganisationType/
+
+**Flow type**: Optional element to override the top-level default-flow-type elemen
+http://iatistandard.org/202/codelists/FlowType/
+
+**Finance type**: Optional element to override the top-level default-finance-type element on a transaction-by-transaction basis, if needed.
+http://iatistandard.org/202/codelists/FinanceType/
+
+**Aid type**: Optional element to override the top-level default-aid-type element (debt relief, etc.) on a transaction-by-transaction basis if needed
+http://iatistandard.org/202/codelists/AidType/
+
+**Tied status**: Optional element to override the top-level default-tied-status element on a transaction-by-transaction basis if needed
+http://iatistandard.org/202/codelists/TiedStatus/
+
+Publishing your activity/organization file 
+
+
+
+
 
 
 
